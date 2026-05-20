@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {"id": "Artikulli_1", "topic": "Quantum Mechanics"},
+    {"id": "Artikulli_2", "topic": "Quantum Mechanics"},
+    {"id": "Artikulli_3", "topic": "Relativity"},
+    {"id": "Artikulli_4", "topic": "Relativity"},
+    {"id": "Artikulli_5", "topic": "Statistical Physics"},
+    {"id": "Artikulli_6", "topic": "Statistical Physics"},
+    {"id": "Artikulli_7", "topic": "Astrophysics"},
+    {"id": "Artikulli_8", "topic": "Astrophysics"},
+    {"id": "Artikulli_9", "topic": "Machine Learning in Physics"},
+    {"id": "Artikulli_10", "topic": "Machine Learning in Physics"},
+    {"id": "Artikulli_11", "topic": "Chaos Theory"},
+    {"id": "Artikulli_12", "topic": "Chaos Theory"},
+    {"id": "Artikulli_13", "topic": "Nuclear Physics"},
+    {"id": "Artikulli_14", "topic": "Nuclear Physics"},
+    {"id": "Artikulli_15", "topic": "Condensed Matter"}
+  ],
+  "edges": [
+    {"source": "Artikulli_1", "target": "Artikulli_2", "weight": 5.0, "type": "citation"},
+    {"source": "Artikulli_2", "target": "Artikulli_3", "weight": 3.5, "type": "citation"},
+    {"source": "Artikulli_3", "target": "Artikulli_1", "weight": 1.2, "type": "coauthorship"},
+    {"source": "Artikulli_4", "target": "Artikulli_3", "weight": 4.0, "type": "citation"},
+    {"source": "Artikulli_5", "target": "Artikulli_6", "weight": 2.5, "type": "coauthorship"},
+    {"source": "Artikulli_6", "target": "Artikulli_1", "weight": 6.0, "type": "citation"},
+    {"source": "Artikulli_7", "target": "Artikulli_4", "weight": 4.5, "type": "citation"},
+    {"source": "Artikulli_8", "target": "Artikulli_7", "weight": 3.0, "type": "coauthorship"},
+    {"source": "Artikulli_9", "target": "Artikulli_10", "weight": 7.0, "type": "citation"},
+    {"source": "Artikulli_10", "target": "Artikulli_5", "weight": 2.0, "type": "citation"},
+    {"source": "Artikulli_11", "target": "Artikulli_12", "weight": 5.5, "type": "citation"},
+    {"source": "Artikulli_12", "target": "Artikulli_6", "weight": 1.5, "type": "citation"},
+    {"source": "Artikulli_13", "target": "Artikulli_14", "weight": 4.0, "type": "coauthorship"},
+    {"source": "Artikulli_14", "target": "Artikulli_1", "weight": 8.0, "type": "citation"},
+    {"source": "Artikulli_15", "target": "Artikulli_9", "weight": 3.8, "type": "citation"},
+    {"source": "Artikulli_9", "target": "Artikulli_1", "weight": 9.5, "type": "citation"},
+    {"source": "Artikulli_11", "target": "Artikulli_2", "weight": 2.2, "type": "citation"}
+  ]
+}
